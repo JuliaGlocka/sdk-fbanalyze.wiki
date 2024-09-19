@@ -17,8 +17,17 @@ git checkout feat/1/featname
 
 # Commit the changes
 
+Recommendations for the remote repos:
+
 * Commit often
 * Commit only working features
+
+Recommendations for the local repos:
+
+* Committing single file change is usually good idea when this change acts as a separate feature
+* Committing single file is great when merging branches, this leads to less merge conflicts
+* Committing single file is fine when you have a separate entity in a feature, but don't push changes to remote with non-working feature.
+
 
 ## Formatting
 
@@ -42,8 +51,6 @@ git commit -m "add Dockerfile"
 git commit -m "Dockerfile: expose port 5000"
 ```
 
-* Committing single file change is usually good idea when this change acts as a separate feature. 
-* 
 
 * Push the branch to remote
 * 
