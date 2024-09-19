@@ -71,8 +71,6 @@ git commit -m "add Dockerfile" -m "add docker container to the app"
 git commit
 ```
 
-###
-
 ## Formatting
 
 * Use non-capitalized commits, PR's, branch names
