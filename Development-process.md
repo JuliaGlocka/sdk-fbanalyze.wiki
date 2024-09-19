@@ -1,5 +1,6 @@
 * Clone the repo
 * Create a branch
+* Test the code
 * Commit the changes
 * Push branch to remote
 * Create a PR
