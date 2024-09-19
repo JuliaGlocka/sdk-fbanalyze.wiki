@@ -6,3 +6,4 @@
 * Describe a PR
 * Assign yourself to a PR
 * Assign reviewer to a PR
+* Rebase to main branch
