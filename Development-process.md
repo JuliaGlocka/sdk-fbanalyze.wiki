@@ -1,0 +1,8 @@
+* Clone the repo
+* Create a branch
+* Commit the changes
+* Push branch to remote
+* Create a PR
+* Describe a PR
+* Assign yourself to a PR
+* Assign reviewer to a PR
