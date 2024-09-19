@@ -34,7 +34,7 @@ Recommendations for the local repos:
 
 ## Formatting
 
-* use non-capitalized commits, PR's, branch names
+* Use non-capitalized commits, PR's, branch names
 * Use action as the first word
 
 ```
@@ -61,5 +61,26 @@ This is ok when you code is well structured, and you have multiple small edits t
 ```
 git commit -m "fetch users from the fb group"
 ```
+
+
+# Troubleshoot
+
+## Started editing file in a wrong branch
+
+Use `git stash` https://git-scm.com/docs/git-stash
+
+## How to edit previous commit message 
+
+```
+git commit --amend
+```
+
+## How to include new changes in last commit
+
+```
+git add my_forgotten_file.py
+git commit --amend
+```
+
 
 
