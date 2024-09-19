@@ -8,3 +8,6 @@
 * Assign yourself to a PR
 * Assign reviewer to a PR
 * Rebase to main branch
+* Delete remote branch
+* Delete local branch
+* Pull changes for main branch
