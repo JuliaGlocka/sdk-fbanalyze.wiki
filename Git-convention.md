@@ -6,6 +6,8 @@
 
 ```
 feat/1/featname
+bug/1/bugname
+test/1/tests
 ```
 
 ## Commands
@@ -32,6 +34,7 @@ Recommendations for the local repos:
 
 ## Formatting
 
+* use non-capitalized commits, PR's, branch names
 * Use action as the first word
 
 ```
@@ -58,4 +61,5 @@ This is ok when you code is well structured, and you have multiple small edits t
 ```
 git commit -m "fetch users from the fb group"
 ```
+
 
