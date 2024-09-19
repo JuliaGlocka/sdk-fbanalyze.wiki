@@ -24,6 +24,7 @@ Recommendations for the remote repos:
 
 Recommendations for the local repos:
 
+* Use partial commits - if you had to edit single file for two separate features - use partial commits (Github Desktop)
 * Committing single file change is usually good idea when this change acts as a separate feature
 * Committing single file is great when merging branches, this leads to less merge conflicts
 * Committing single file is fine when you have a separate entity in a feature, but don't push changes to remote with non-working feature.
@@ -57,3 +58,4 @@ This is ok when you code is well structured, and you have multiple small edits t
 ```
 git commit -m "fetch users from the fb group"
 ```
+
