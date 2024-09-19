@@ -42,15 +42,18 @@ git commit -m "add Dockerfile"
 git commit -m "added Dockerfile"
 ```
 
-* State the fact that file been added, not what inside of it
+* State the fact that file has been added and not what inside of it
 ```
 git commit -m "add Dockerfile"
 ```
-* When editing file - state which file is it and what's changed in it 
+* When editing file - state which file is it and what changed 
 ```
 git commit -m "Dockerfile: expose port 5000"
 ```
 
+* For a full feature set
 
-* Push the branch to remote
-* 
+This is ok when you code is well structured, and you have multiple small edits through the files
+```
+git commit -m "fetch users from the fb group"
+```
