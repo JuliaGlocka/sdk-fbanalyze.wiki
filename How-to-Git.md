@@ -10,27 +10,68 @@ bug/1/bugname
 test/1/tests
 ```
 
-## Commands
+## Usage
 
+### Creating branch
 ```
 git branch feat/1/featname
 git checkout feat/1/featname
 ```
 
-# Commit the changes
+### Deleting branch
+```
+git branch -D feat/1/featname
+```
 
-Recommendations for the remote repos:
+### Pushing branch to remote
+```
+git push -u feat/1/featname
+```
+
+### Deleting branch from remote
+```
+git push origin --delete feat/1/featname
+```
+or
+```
+git push origin :feat/1/featname
+```
+
+
+# Commits
+
+
+## Recommendations for the remote repos:
 
 * Commit often
 * Commit only working features
 
-Recommendations for the local repos:
+## Recommendations for the local repos:
 
 * Use partial commits - if you had to edit single file for two separate features - use partial commits (Github Desktop)
 * Committing single file change is usually good idea when this change acts as a separate feature
 * Committing single file is great when merging branches, this leads to less merge conflicts
 * Committing single file is fine when you have a separate entity in a feature, but don't push changes to remote with non-working feature.
 
+## Usage
+
+### Single message
+```
+git commit -m "add Dockerfile"
+```
+### Multi message
+
+```
+git commit -m "add Dockerfile" -m "add docker container to the app"
+```
+
+### For large messages
+
+```
+git commit
+```
+
+###
 
 ## Formatting
 
