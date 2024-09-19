@@ -1,6 +1,6 @@
 ! Use bash autocomplete
 
-# Create a branch
+# Branching
 
 ## Naming
 
