@@ -82,5 +82,18 @@ git add my_forgotten_file.py
 git commit --amend
 ```
 
+## How to go back to previous commit
+
+```
+git reset --hard HEAD
+```
+
+## How to go back to some specific commit
+
+```
+git reset --hard <commit_hash>
+```
+
+
 
 
