@@ -88,11 +88,15 @@ git commit --amend
 git reset --hard HEAD
 ```
 
+NEVER DO THIS IN MAIN BRANCH! This will spoil your git history tree, recommended to use only for your own branches. 
+
 ## How to go back to some specific commit
 
 ```
 git reset --hard <commit_hash>
 ```
+
+NEVER DO THIS IN MAIN BRANCH! This will spoil your git history tree, recommended to use only for your own branches. 
 
 
 
