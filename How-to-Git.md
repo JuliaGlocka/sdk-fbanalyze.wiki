@@ -18,6 +18,12 @@ git branch feat/1/featname
 git checkout feat/1/featname
 ```
 
+or with one command
+
+```
+git switch -c feat/1/featname
+```
+
 ### Deleting branch
 ```
 git branch -D feat/1/featname
@@ -25,7 +31,7 @@ git branch -D feat/1/featname
 
 ### Pushing branch to remote
 ```
-git push -u feat/1/featname
+git push -u origin feat/1/featname
 ```
 
 ### Deleting branch from remote
