@@ -31,7 +31,7 @@ git branch -D feat/1/featname
 
 ### Pushing branch to remote
 ```
-git push -u origin feat/1/featname
+git push origin feat/1/featname
 ```
 
 ### Deleting branch from remote
